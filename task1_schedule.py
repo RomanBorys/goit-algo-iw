@@ -27,7 +27,7 @@ def create_schedule(subjects, teachers):
                 best_covered = covered
 
         if not best_teacher or not best_covered:
-            return None  # Неможливо покрити всі предмети
+            return None  
 
         best_teacher.assigned_subjects = best_covered
         schedule.append(best_teacher)
